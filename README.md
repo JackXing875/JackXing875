@@ -9,7 +9,7 @@ I also have experience in **Visual SLAM and robotic perception**, which has shap
 **Connect with me:**
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge\&logo=google-scholar\&logoColor=white)](https://scholar.google.com/citations?user=1X2VP3AAAAAJ&hl=en) 
-[![X (Twitter)](https://img.shields.io/badge/X_\(Twitter\)-000000?style=for-the-badge\&logo=x\&logoColor=white)](https://x.com/Schrieffer875) 
+[![X (Twitter)](https://img.shields.io/badge/X_\(Twitter\)-000000?style=for-the-badge\&logo=x\&logoColor=white)](https://x.com/TimXingQwQ) 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:xjack875@gmail.com)
 
 ---
